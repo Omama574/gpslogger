@@ -1,0 +1,22 @@
+# Built output
+/build
+app/build
+.gradle
+
+# Local config (machine-specific paths, SDK locations)
+local.properties
+
+# IDE files
+/.idea/caches
+/.idea/workspace.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+*.iml
+
+# Kotlin incremental compilation
+.kotlin/
+
+# Profiling
+captures/
